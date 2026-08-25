@@ -7,7 +7,7 @@
     "express": "4.13.3",
     "body-parser": "1.13.3",
     "colors": "0.6.2",
-    "mysql": "2.8.0",
+    "mysql": "2.14.0",
     "bcrypt": "0.8.4",
     "moment": "2.6.0",
     "jwt-simple": "0.2.0"
